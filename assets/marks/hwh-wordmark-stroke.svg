@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" fill="none" aria-hidden="true">
+  <!-- Original HWH stroke wordmark for the loader. Not derived from Two26. -->
+  <path class="wm-guide" d="M16 70 C 120 18, 200 122, 260 70 S 400 18, 504 70" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  <g class="wm-letters" stroke="currentColor" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+    <path class="wm-h1" d="M40 22 V118 M40 70 H118 M118 22 V118"/>
+    <path class="wm-w" d="M168 22 L208 118 L250 42 L292 118 L332 22"/>
+    <path class="wm-h2" d="M382 22 V118 M382 70 H460 M460 22 V118"/>
+  </g>
+</svg>

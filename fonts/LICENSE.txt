@@ -1,0 +1,9 @@
+Fonts bundled for self-hosting, not hotlinked.
+
+- Clash Display and Satoshi: Indian Type Foundry via Fontshare.
+  License: https://www.fontshare.com/licenses/ffs (free for personal and commercial use, with Fontshare terms).
+- Noto Sans SC (Chinese Simplified subset): SIL Open Font License 1.1.
+  https://fonts.google.com/noto/specimen/Noto+Sans+SC / https://scripts.sil.org/OFL
+
+These files are the official distributed fonts. They are not Two26's licensed faces
+(MD Nichrome / Neue Montreal) and must not be replaced with those files.
